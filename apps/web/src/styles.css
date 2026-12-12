@@ -893,3 +893,9 @@ dd .hint {
   display: block;
   margin: 0.15rem 0 0;
 }
+
+/* prose pages (privacy) */
+.prose h2 { font-size: 1.1rem; margin: 1.5rem 0 0.4rem; }
+.prose ul { padding-left: 1.2rem; margin: 0.4rem 0; }
+.prose li { margin: 0.3rem 0; }
+.prose p { line-height: 1.55; }

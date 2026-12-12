@@ -6,6 +6,7 @@ import { EventPanel } from './pages/EventPanel';
 import { Landing } from './pages/Landing';
 import { Match } from './pages/Match';
 import { NewEvent } from './pages/NewEvent';
+import { Privacy } from './pages/Privacy';
 import { PublicEvent } from './pages/PublicEvent';
 import { ResetPassword } from './pages/ResetPassword';
 import { ResetPin } from './pages/ResetPin';
@@ -30,6 +31,7 @@ export function App() {
     <Routes>
       <Route element={<PublicLayout />}>
         <Route path="/" element={<Landing />} />
+        <Route path="/privacidade" element={<Privacy />} />
         <Route path="/verificar" element={<Verify />} />
         <Route path="/redefinir-senha" element={<ResetPassword />} />
         <Route path="/e/:publicToken" element={<PublicEvent />} />

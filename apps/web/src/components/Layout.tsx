@@ -31,7 +31,9 @@ function Shell({ nav, children }: { nav?: React.ReactNode; children: React.React
         {children}
       </main>
       <footer className="site-footer wrap">
-        <p>Seus dados (nome, e-mail e fotos) são apagados 30 dias após o evento.</p>
+        <p>
+          Seus dados (nome, e-mail e fotos) são apagados 30 dias após o evento. <Link to="/privacidade">Política de privacidade</Link>
+        </p>
       </footer>
     </>
   );
