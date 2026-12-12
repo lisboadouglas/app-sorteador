@@ -1,0 +1,11 @@
+export const WISH_LIMIT = 5;
+export const SIGNUP_DEADLINE_DAYS_BEFORE_EVENT = 5;
+export const CLEANUP_DAYS_AFTER_EVENT = 30;
+export const MIN_PARTICIPANTS = 3;
+export const MAX_PIN_ATTEMPTS = 5;
+export const PIN_LOCK_MINUTES = 15;
+export const PASSWORD_RESET_TTL_MINUTES = 60;
+export const PIN_RESET_TTL_MINUTES = 60;
+export const EMAIL_VERIFY_TTL_HOURS = 24;
+export const PIN_REGEX = /^\d{4}$/;
+export const PHOTO_MAX_BYTES = 5 * 1024 * 1024;

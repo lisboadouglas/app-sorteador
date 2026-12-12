@@ -1,0 +1,15 @@
+node_modules
+dist
+data
+.env
+*.tsbuildinfo
+coverage
+
+.omc
+playwright-report
+test-results
+.env.*
+!.env.example
+*.tar.gz
+*.sha256
+*.log
